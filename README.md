@@ -15,7 +15,7 @@ My site is **[abhnvgrg.vercel.app](https://abhnvgrg.vercel.app)**.
 
 **Merged pull requests**
 
-- OSSF CVE Binary Tool: [#6678](https://github.com/ossf/cve-bin-tool/pull/6678), [#6679](https://github.com/ossf/cve-bin-tool/pull/6679)
+- OSSF CVE Binary Tool: [#6678](https://github.com/ossf/cve-bin-tool/pull/6678), [#6679](https://github.com/ossf/cve-bin-tool/pull/6679), [#6690](https://github.com/ossf/cve-bin-tool/pull/6690)
 - IBM's Docling Pipelines: [#44](https://github.com/docling-project/docling-pipelines/pull/44), [#1017](https://github.com/docling-project/docling-pipelines/pull/1017), [#1018](https://github.com/docling-project/docling-pipelines/pull/1018), [#1019](https://github.com/docling-project/docling-pipelines/pull/1019), [#1020](https://github.com/docling-project/docling-pipelines/pull/1020)
 - Weights & Biases rai-toolkit: [#61](https://github.com/wandb/rai-toolkit/pull/61), [#68](https://github.com/wandb/rai-toolkit/pull/68)
 
