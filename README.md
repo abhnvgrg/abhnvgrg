@@ -8,12 +8,10 @@ My site is **[abhnvgrg.vercel.app](https://abhnvgrg.vercel.app)**.
 
 **Things I built**
 
-| | |
-| --- | --- |
-| [Chairlift](https://github.com/abhnvgrg/chairlift) | A language model server written from scratch in PyTorch, 5 times as fast as Hugging Face transformers on the same GPU. [Watch it work](https://abhnvgrg.vercel.app/chairlift/) |
-| [Research assistant](https://github.com/abhnvgrg/Research-Assistant) | Splits a question, searches documents and the web, writes a cited answer and reviews it |
-| [Amazon ML Challenge 2026](https://github.com/abhnvgrg/amazon-ml-2026-entity-resolution) | Finds records of the same business in messy data. A solo entry, built in 72 hours |
-| [Portfolio Risk Engine](https://github.com/abhnvgrg/portfolio-risk-engine) | Value at risk, stress tests and optimization for stock portfolios |
+- **[Chairlift](https://github.com/abhnvgrg/chairlift):** a language model server written from scratch in PyTorch, 5 times as fast as Hugging Face transformers on the same GPU. [Watch it work](https://abhnvgrg.vercel.app/chairlift/)
+- **[Research assistant](https://github.com/abhnvgrg/Research-Assistant):** splits a question, searches documents and the web, writes a cited answer and reviews it
+- **[Amazon ML Challenge 2026](https://github.com/abhnvgrg/amazon-ml-2026-entity-resolution):** finds records of the same business in messy data. A solo entry, built in 72 hours
+- **[Portfolio Risk Engine](https://github.com/abhnvgrg/portfolio-risk-engine):** value at risk, stress tests and optimization for stock portfolios
 
 **Merged pull requests**
 
